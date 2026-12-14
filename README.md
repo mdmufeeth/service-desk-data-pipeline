@@ -53,3 +53,18 @@ The following analyses were performed:
 
 ## Project Outcome
 Successfully built a basic end-to-end data pipeline that cleans, validates, and loads 48,549 service desk tickets into MySQL for further analysis.
+
+
+
+## Pipeline Architecture
+
+```mermaid
+flowchart TD
+    A["Raw CSV Dataset"] --> B["Data Exploration"]
+    B --> C["Data Quality Checks"]
+    C --> D["Data Cleaning"]
+    D --> E["Data Validation"]
+    E --> F["Load into MySQL"]
+    F --> G["SQL Analysis"]
+    G --> H["Insights and Results"]
+```
